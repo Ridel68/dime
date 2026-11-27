@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ricardo Delgadillo | Diseñador gráfico y docente universitario</title>
+<meta name="description" content="Ricardo Delgadillo: diseñador gráfico, docente universitario y coordinador académico. Branding, packaging, diseño editorial, web y 3D. Managua, Nicaragua.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ricardo Delgadillo | Diseñador gráfico y docente universitario">
+<meta property="og:description" content="Más de 30 años en diseño gráfico y más de 15 en docencia universitaria. Portafolio y CV.">
+<meta property="og:image" content="images/avatar.jpg">
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e0e10; --panel:#17171a; --line:#2a2a2f; --text:#ece9e4; --muted:#a09d97;
+  --accent:#ff4d1c; --accent-2:#ff9a73;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 1rem/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+section{padding:96px 0}
+.eyebrow{font:500 .8rem/1 "Space Grotesk",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+h2{font-size:clamp(2rem,4.5vw,3.2rem);margin-bottom:40px;letter-spacing:-.02em}
+.btn{display:inline-block;padding:14px 26px;border-radius:8px;font:500 .95rem "Space Grotesk",sans-serif;text-decoration:none;border:1.5px solid var(--accent);transition:.2s}
+.btn.primary{background:var(--accent);color:#120a02}
+.btn.primary:hover{background:var(--accent-2);border-color:var(--accent-2)}
+.btn.ghost{border-color:#555;color:var(--text)}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px}
+
+/* Navegación */
+header{position:sticky;top:0;z-index:20;background:rgba(14,14,16,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font:700 1.15rem "Space Grotesk",sans-serif;text-decoration:none;letter-spacing:-.01em}
+.brand span{color:var(--accent)}
+nav ul{display:flex;gap:28px;list-style:none;align-items:center}
+nav a{text-decoration:none;color:var(--muted);font-size:.92rem;transition:.2s}
+nav a:hover{color:var(--accent)}
+.nav .btn{padding:9px 18px;font-size:.88rem}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:6px;padding:7px 12px;font-size:1rem;cursor:pointer}
+
+/* Hero */
+.hero{padding:72px 0 88px;background:radial-gradient(900px 500px at 78% 40%,rgba(255,77,28,.14),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hello{color:var(--muted);font-size:1.05rem;margin-bottom:6px}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);letter-spacing:-.03em;margin-bottom:10px}
+.role{font:700 clamp(1.3rem,2.6vw,1.9rem) "Space Grotesk",sans-serif;color:var(--accent);margin-bottom:20px}
+.lead{max-width:520px;color:var(--muted);margin-bottom:30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);background:var(--panel);border:1px solid var(--line);border-radius:12px;max-width:620px}
+.stats div{padding:18px 16px;border-right:1px solid var(--line)}
+.stats div:last-child{border:0}
+.stats b{display:block;font:700 1.6rem "Space Grotesk",sans-serif;color:var(--accent)}
+.stats small{color:var(--muted);font-size:.78rem;line-height:1.3;display:block}
+.portrait{justify-self:center;position:relative;width:min(380px,100%)}
+.portrait::before{content:"";position:absolute;inset:8% -6% -6% 10%;border-radius:50%;background:#1b1b1f;z-index:0}
+.portrait img{position:relative;z-index:1;border-radius:20px;width:100%;filter:grayscale(.15) contrast(1.03);border:1px solid var(--line)}
+
+/* Servicios */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px;transition:.2s}
+.card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.card h3{font-size:1.2rem;margin-bottom:12px;color:var(--accent)}
+.card ul{list-style:none;color:var(--muted);font-size:.94rem}
+.card li{padding:4px 0;border-bottom:1px dashed #26262b}
+.card li:last-child{border:0}
+
+/* Portafolio */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.filters button{background:none;border:1px solid var(--line);color:var(--muted);padding:8px 18px;border-radius:99px;font:500 .88rem Inter,sans-serif;cursor:pointer;transition:.2s}
+.filters button:hover,.filters button.on{border-color:var(--accent);color:#120a02;background:var(--accent)}
+.grid{columns:4;column-gap:14px}
+.work{position:relative;display:block;width:100%;break-inside:avoid;margin-bottom:14px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff;cursor:pointer;padding:0}
+.work img{width:100%;height:auto;transition:.4s}
+.work:hover img{transform:scale(1.05)}
+.work span{position:absolute;inset:auto 0 0 0;padding:34px 14px 14px;background:linear-gradient(transparent,rgba(0,0,0,.88));color:#fff;font:500 .88rem "Space Grotesk",sans-serif;text-align:left;opacity:0;transition:.25s}
+.work:hover span,.work:focus-visible span{opacity:1}
+.work.hide{display:none}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--text);width:min(860px,92vw);padding:0;margin:auto}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+.modal{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.modal img{width:100%;height:100%;max-height:70vh;object-fit:contain;background:#fff}
+.modal div{padding:30px}
+.modal h3{font-size:1.5rem;margin-bottom:8px}
+.modal .tag{color:var(--accent);font-size:.85rem;margin-bottom:14px}
+.modal p{color:var(--muted);margin-bottom:10px}
+.close{position:absolute;top:10px;right:12px;background:#000a;border:1px solid #555;color:#fff;border-radius:50%;width:36px;height:36px;font-size:1.1rem;cursor:pointer}
+
+/* Trayectoria */
+.cols{display:grid;grid-template-columns:1.25fr 1fr;gap:56px}
+.tl{list-style:none;border-left:2px solid var(--line);padding-left:26px}
+.tl li{position:relative;padding-bottom:26px}
+.tl li::before{content:"";position:absolute;left:-33px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
+.tl time{font:500 .8rem "Space Grotesk",sans-serif;color:var(--accent);letter-spacing:.05em}
+.tl h4{font-size:1.1rem;margin:4px 0 2px}
+.tl em{color:var(--muted);font-style:normal;font-size:.9rem}
+.tl p{color:var(--muted);font-size:.93rem;margin-top:6px}
+.col-title{font-size:1.5rem;margin-bottom:26px}
+.logro{display:inline-block;margin-top:8px;font-size:.82rem;color:var(--accent-2);background:rgba(255,77,28,.1);border:1px solid rgba(255,77,28,.3);border-radius:6px;padding:3px 10px}
+
+/* Contacto */
+.contact{background:var(--accent);color:#120a02;border-radius:22px;padding:56px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.contact h2{margin:0 0 12px;color:#120a02}
+.contact p{max-width:440px}
+.contact ul{list-style:none;font:500 1.05rem "Space Grotesk",sans-serif}
+.contact li{padding:8px 0;border-bottom:1px solid rgba(0,0,0,.2)}
+.contact a{text-decoration:none}
+.contact a:hover{text-decoration:underline}
+.contact .btn{border-color:#120a02;background:#120a02;color:var(--text);margin-top:22px}
+.contact .btn:hover{background:#2a1a0c}
+footer{padding:36px 0;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);margin-top:96px}
+
+@media (max-width:900px){
+  .hero .wrap,.cols,.contact{grid-template-columns:1fr}
+  .services{grid-template-columns:1fr 1fr}
+  .grid{columns:2}
+  .portrait{order:-1;width:min(280px,70%)}
+  .modal{grid-template-columns:1fr}
+  .menu-btn{display:block}
+  nav ul{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--bg);padding:18px;border-bottom:1px solid var(--line);gap:16px}
+  nav ul.open{display:flex}
+  .contact{padding:34px 24px}
+}
+@media (max-width:560px){
+  .services{grid-template-columns:1fr}
+  .grid{columns:1}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats div:nth-child(2){border-right:0}
+  .stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  section{padding:68px 0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#inicio" class="brand">Ridel<span>.</span></a>
+    <nav aria-label="Principal">
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+      <ul id="menu">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#portafolio">Portafolio</a></li>
+        <li><a href="#trayectoria">Trayectoria</a></li>
+        <li><a href="#contacto" class="btn primary">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="hello">Hola, soy</p>
+      <h1>Ricardo Delgadillo</h1>
+      <p class="role">Diseñador gráfico y docente universitario</p>
+      <p class="lead">Diseño marcas, packaging, publicaciones y sitios web, y formo a nuevos diseñadores. He coordinado carreras de Diseño Gráfico, Marketing y Comunicación. Vivo en Managua, Nicaragua.</p>
+      <div class="cta">
+        <a class="btn primary" href="#contacto">Trabajemos juntos</a>
+        <a class="btn ghost" href="doc/CVridel_2026.pdf" download>Descargar CV</a>
+      </div>
+      <div class="stats" role="list">
+        <div role="listitem"><b>30+</b><small>años en diseño gráfico</small></div>
+        <div role="listitem"><b>15+</b><small>años en docencia universitaria</small></div>
+        <div role="listitem"><b>3</b><small>carreras con diseño curricular</small></div>
+        <div role="listitem"><b>1.º</b><small>en matrícula, 1S2023 (UCA)</small></div>
+      </div>
+    </div>
+    <div class="portrait"><img src="images/avatar.jpg" alt="Retrato de Ricardo Delgadillo" width="337" height="415"></div>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="wrap">
+    <p class="eyebrow">Qué hago</p>
+    <h2>Servicios</h2>
+    <div class="services">
+      <article class="card"><h3>Branding</h3><ul><li>Estrategia y consultoría</li><li>Auditoría de marca</li><li>Naming</li><li>Diseño de identidad</li><li>Material corporativo</li><li>Packaging</li></ul></article>
+      <article class="card"><h3>Digital</h3><ul><li>Diseño UX/UI</li><li>Webs corporativas</li><li>Modelado 3D y animación</li><li>Marketing digital</li><li>Gestión de redes sociales</li></ul></article>
+      <article class="card"><h3>Editorial</h3><ul><li>Diseño y maquetación impresa o digital</li><li>Catálogos</li><li>Revistas, libros y boletines</li><li>Infografías</li></ul></article>
+      <article class="card"><h3>Creatividad</h3><ul><li>Comunicación visual</li><li>Gráfica publicitaria</li><li>Campañas digitales</li><li>Marketing de contenidos</li></ul></article>
+      <article class="card"><h3>Merchandising</h3><ul><li>Visual merchandising</li><li>Material POP</li><li>Diseño de stands para feria</li><li>Escaparates</li></ul></article>
+      <article class="card"><h3>Docencia y formación</h3><ul><li>Cinema 4D y modelado digital</li><li>Photoshop e InDesign</li><li>Diseño curricular por competencias</li><li>Asesoría académica</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section id="portafolio">
+  <div class="wrap">
+    <p class="eyebrow">Trabajo seleccionado</p>
+    <h2>Portafolio</h2>
+    <div class="filters" role="group" aria-label="Filtrar proyectos">
+      <button class="on" data-f="*">Todo</button>
+      <button data-f="branding">Branding</button>
+      <button data-f="diseno">Diseño</button>
+      <button data-f="web">Web</button>
+      <button data-f="3d">3D</button>
+      <button data-f="marketing">Marketing</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="trayectoria">
+  <div class="wrap cols">
+    <div>
+      <p class="eyebrow">Experiencia</p>
+      <h3 class="col-title">Trayectoria</h3>
+      <ul class="tl">
+        <li><time>1S2024 – actualidad</time><h4>Docente universitario</h4><em>UNICA-FADA</em><p>Docente de planta desde 1S2026. Talleres de Modelado Digital I a IV (Cinema 4D) y Diseño Digital (Photoshop, InDesign).</p></li>
+        <li><time>MAY 2024 – FEB 2026</time><h4>Coordinador de carreras</h4><em>UCC</em><p>Marketing y Publicidad, Diseño Gráfico y Publicitario, y Comunicación Empresarial y RR. PP.</p><span class="logro">Diseño curricular de las tres carreras y modernización de planes de estudio</span></li>
+        <li><time>2020 – 2023</time><h4>Coordinador de Diseño Gráfico</h4><em>Universidad Centroamericana (UCA)</em><p>Gestión académica y del personal docente.</p><span class="logro">Primer lugar de matrícula, 1S2023</span></li>
+        <li><time>2009 – 2020</time><h4>Docente universitario</h4><em>UCA</em><p>Docente, tutor y evaluador de formas de culminación de estudios. Revisión y actualización de 10 programas de asignaturas.</p></li>
+        <li><time>2016 – actualidad</time><h4>Creativo publicitario freelance</h4><em>Independiente</em><p>Restaurantes, hoteles y organizaciones no gubernamentales.</p></li>
+        <li><time>2014 – 2016</time><h4>Diseñador gráfico in-house</h4><em>Panzyma Laboratories</em><p>Packaging, diseño editorial y marketing digital.</p></li>
+        <li><time>2008 – 2009</time><h4>Diseñador publicitario y editorial</h4><em>DDB Nicaragua</em></li>
+        <li><time>1999 – 2007</time><h4>Creativo gráfico</h4><em>ESKIMO, S.A.</em><p>Packaging, visual merchandising, material POP y sitio web con e-commerce.</p></li>
+        <li><time>1989 – 1999</time><h4>Diseño y preprensa digital</h4><em>Lotería Nacional · EDITRONIC</em></li>
+      </ul>
+    </div>
+    <div>
+      <p class="eyebrow">Formación</p>
+      <h3 class="col-title">Educación</h3>
+      <ul class="tl">
+        <li><time>2020 – 2022</time><h4>Maestría en Gerencia de Marketing y Publicidad</h4><em>Universidad Nacional Politécnica (UNP)</em><p>Finalizada, en proceso de titulación.</p></li>
+        <li><time>2006</time><h4>Diseño de Identidad Corporativa</h4><em>UCA</em></li>
+        <li><time>2003</time><h4>Gerencia de Mercadeo y Publicidad</h4><em>Universidad Americana (UAM)</em><p>Con profesores del Tecnológico de Monterrey, México.</p></li>
+        <li><time>1993 – 1998</time><h4>Licenciatura en Diseño Gráfico</h4><em>UPOLI</em><p>Primera cohorte de la carrera en Nicaragua.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>¿Trabajamos juntos?</h2>
+        <p>Cuéntame sobre tu proyecto de marca, packaging, editorial o web, o escríbeme por una oportunidad docente o académica.</p>
+        <a class="btn" href="mailto:rdelgadillog@gmail.com">Escríbeme</a>
+      </div>
+      <ul>
+        <li><a href="mailto:rdelgadillog@gmail.com">rdelgadillog@gmail.com</a></li>
+        <li><a href="tel:+50557692305">+505 5769-2305</a></li>
+        <li>Managua, Nicaragua</li>
+        <li><a href="doc/CVridel_2026.pdf" download>Descargar CV (PDF)</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Ricardo Delgadillo. Todos los derechos reservados.</div></footer>
+
+<dialog id="dlg" aria-label="Detalle del proyecto">
+  <button class="close" aria-label="Cerrar">×</button>
+  <div class="modal"><img id="dImg" alt=""><div><h3 id="dTitle"></h3><p class="tag" id="dTag"></p><div id="dText"></div></div></div>
+</dialog>
+
+<script>
+const works=[
+ {img:'pt9.png',t:'Informe ProNicaragua',c:['diseno','marketing'],tag:'Branding · Diseño editorial · Julio 2007',d:['Diseño editorial de una publicación corporativa: de la portada a los gráficos internos, con retoque fotográfico.']},
+ {img:'pt10.png',t:'Kola Shaler',c:['diseno','marketing'],tag:'Diseño · Marketing',d:['Gráfica publicitaria para la marca Kola Shaler.']},
+ {img:'w_eskimo_grande.jpg',t:'Eskimo Grande',c:['diseno','marketing'],tag:'Diseño publicitario · Anuncio de revista',d:['Anuncio de revista para la campaña de lanzamiento de Eskimo Grande.']},
+ {img:'pt8.png',t:'Manual de identidad Quimvetsa',c:['branding','diseno'],tag:'Branding · Diseño editorial',d:['Manual de identidad corporativa: composición, fotografía corporativa y aplicaciones de marca.']},
+ {img:'w_biomax.jpg',t:'Rediseño de empaque BioMax',c:['branding','diseno'],tag:'Packaging',d:['Rediseño de la caja plegadiza del producto BIO-MAX, con comparación entre el diseño anterior y el nuevo.']},
+ {img:'pt6.png',t:'El Maguey',c:['branding'],tag:'Branding',d:['Logotipo y paleta de color para El Maguey, tapas y algo más.']},
+ {img:'w_nutrimax.jpg',t:'Saco Nutrimax',c:['branding','diseno'],tag:'Packaging',d:['Diseño del saco para el alimento balanceado Nutrimax.']},
+ {img:'w_camion.jpg',t:'Rotulación de camión Nutrimax',c:['diseno','marketing'],tag:'Diseño · Marketing',d:['Rotulación de camión con vinil autoadhesivo.']},
+ {img:'w_panzyma_anuncio.jpg',t:'Panzyma Laboratories',c:['diseno','marketing'],tag:'Diseño publicitario · Anuncio de revista',d:['Anuncio para revista cinematográfica de Panzyma Laboratories.']},
+ {img:'w_panzyma_triptico.jpg',t:'Tríptico Neumología Pediátrica',c:['diseno'],tag:'Diseño editorial · Tríptico tamaño legal',d:['Folleto tríptico para el curso de actualización en Neumología Pediátrica.']},
+ {img:'w_doramax.jpg',t:'DoraMax',c:['diseno','marketing'],tag:'Diseño publicitario · Anuncio de revista',d:['Anuncio de página completa para DoraMax.']},
+ {img:'w_yoplait.jpg',t:'Yoplait',c:['diseno','marketing'],tag:'Material POP · Afiche 17"×22"',d:['Afiche de punto de venta para Yoplait.']},
+ {img:'w_eskimo_movil.jpg',t:'Decoración Eskimo móvil',c:['diseno','marketing'],tag:'Diseño · Merchandising',d:['Decoración de las unidades móviles de venta de Eskimo.']},
+ {img:'pt5.jpg',t:'Exhibidor Chivas Regal',c:['diseno','marketing','3d'],tag:'Diseño · Merchandising · 3D',d:['Diseño y modelado 3D de exhibidor para punto de venta.']},
+ {img:'w_stand_quimvetsa.jpg',t:'Stand para congreso veterinario',c:['diseno','marketing','3d'],tag:'Visualización 3D · Exhibición',d:['Propuestas 3D de stand para congreso veterinario, con las marcas Quimvetsa, Draminski y Pro Pac.']},
+ {img:'w_microbus_propac.jpg',t:'Forro de microbús PRO PAC',c:['diseno','marketing','3d'],tag:'Rotulación · Visualización 3D · Mayo 2013',d:['Proyecto de forro vehicular para PRO PAC, con planos de dimensiones y visualización 3D.']},
+ {img:'w_vino.jpg',t:'Render de vino',c:['3d'],tag:'Visualización 3D',d:['Render 3D de botella y copa de vino.']},
+ {img:'w_stand3d.jpg',t:'Stand de exhibición 3D',c:['3d'],tag:'Visualización 3D',d:['Modelado 3D de stand de exhibición.']},
+ {img:'pt3.png',t:'Sitio web Quimvetsa',c:['web'],tag:'Web',d:['Diseño del sitio web de Quimvetsa.']},
+ {img:'pt7.png',t:'Sitio web institucional',c:['web'],tag:'Web',d:['Diseño de sitio web institucional.']},
+ {img:'pt4.jpg',t:'Caminata por la Seguridad Ciudadana',c:['web','marketing'],tag:'Web · Marketing',d:['Sitio web para la campaña de la Caminata por la Seguridad Ciudadana y el Medio Ambiente.']}
+];
+const grid=document.getElementById('grid'),dlg=document.getElementById('dlg');
+works.forEach((w,i)=>{
+  const b=document.createElement('button');b.className='work';b.dataset.c=w.c.join(' ');
+  b.innerHTML=`<img src="images/portfolio/${w.img}" alt="${w.t}" loading="lazy"><span>${w.t}</span>`;
+  b.onclick=()=>{dImg.src='images/portfolio/'+w.img;dImg.alt=w.t;dTitle.textContent=w.t;dTag.textContent=w.tag;dText.innerHTML=w.d.map(p=>`<p>${p}</p>`).join('');dlg.showModal()};
+  grid.appendChild(b);
+});
+document.querySelectorAll('.filters button').forEach(btn=>btn.onclick=()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));btn.classList.add('on');
+  const f=btn.dataset.f;document.querySelectorAll('.work').forEach(w=>w.classList.toggle('hide',f!=='*'&&!w.dataset.c.split(' ').includes(f)));
+});
+dlg.querySelector('.close').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+const mb=document.querySelector('.menu-btn'),menu=document.getElementById('menu');
+mb.onclick=()=>{const o=menu.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>{menu.classList.remove('open');mb.setAttribute('aria-expanded',false)});
+</script>
+</body>
+</html>
