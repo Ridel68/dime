@@ -93,6 +93,13 @@ dialog::backdrop{background:rgba(0,0,0,.75)}
 .modal p{color:var(--muted);margin-bottom:10px}
 .close{position:absolute;top:10px;right:12px;background:#000a;border:1px solid #555;color:#fff;border-radius:50%;width:36px;height:36px;font-size:1.1rem;cursor:pointer}
 
+.videos{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:18px;align-items:start}
+.vid{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.vid video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.vid.vert video{aspect-ratio:9/16}
+.vid h3{font-size:1.1rem;padding:16px 20px 4px}
+.vid p{color:var(--muted);font-size:.9rem;padding:0 20px 18px}
+
 /* Trayectoria */
 .cols{display:grid;grid-template-columns:1.25fr 1fr;gap:56px}
 .tl{list-style:none;border-left:2px solid var(--line);padding-left:26px}
@@ -121,6 +128,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.85rem;border-top:1px solid v
   .hero .wrap,.cols,.contact{grid-template-columns:1fr}
   .services{grid-template-columns:1fr 1fr}
   .grid{columns:2}
+  .videos{grid-template-columns:1fr}
   .portrait{order:-1;width:min(280px,70%)}
   .modal{grid-template-columns:1fr}
   .menu-btn{display:block}
@@ -149,6 +157,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.85rem;border-top:1px solid v
       <ul id="menu">
         <li><a href="#servicios">Servicios</a></li>
         <li><a href="#portafolio">Portafolio</a></li>
+        <li><a href="#reel">Reel</a></li>
         <li><a href="#trayectoria">Trayectoria</a></li>
         <li><a href="#contacto" class="btn primary">Contacto</a></li>
       </ul>
@@ -207,6 +216,17 @@ footer{padding:36px 0;color:var(--muted);font-size:.85rem;border-top:1px solid v
       <button data-f="marketing">Marketing</button>
     </div>
     <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="reel">
+  <div class="wrap">
+    <p class="eyebrow">En movimiento</p>
+    <h2>Reel y animación</h2>
+    <div class="videos">
+      <figure class="vid vert"><video controls preload="metadata" playsinline aria-label="Reel de Ricardo Delgadillo"><source src="video/02reel.mp4" type="video/mp4"></video><h3>Reel</h3><p>Selección de animación y edición de video.</p></figure>
+      <figure class="vid"><video controls preload="metadata" playsinline aria-label="Portafolio animado de Ricardo Delgadillo"><source src="video/01portafolioridel_2.mp4" type="video/mp4"></video><h3>Portafolio animado</h3><p>Recorrido animado por proyectos de diseño y 3D.</p></figure>
+    </div>
   </div>
 </section>
 
