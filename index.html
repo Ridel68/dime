@@ -1,873 +1,334 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" translate="no">
 <head>
-<meta http-equiv="content-type" content="text/html; charset=UTF-8">
-<!--<style>.gm-style .gm-style-mtc label,.gm-style .gm-style-mtc div{font-weight:400}</style>
-<style>.gm-control-active>img{box-sizing:content-box;display:none;left:50%;pointer-events:none;position:absolute;top:50%;transform:translate(-50%,-50%)}.gm-control-active>img:nth-child(1){display:block}.gm-control-active:hover>img:nth-child(1),.gm-control-active:active>img:nth-child(1){display:none}.gm-control-active:hover>img:nth-child(2),.gm-control-active:active>img:nth-child(3){display:block}
-</style>-->
-<link type="text/css" rel="stylesheet" href="css/css.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<meta http-equiv="content-language" content="es">
+<title>Ricardo Delgadillo | Diseñador gráfico y docente universitario</title>
+<meta name="description" content="Ricardo Delgadillo: diseñador gráfico, docente universitario y coordinador académico. Branding, packaging, diseño editorial, web y 3D. Managua, Nicaragua.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ricardo Delgadillo | Diseñador gráfico y docente universitario">
+<meta property="og:description" content="Más de 30 años en diseño gráfico y más de 15 en docencia universitaria. Portafolio y CV.">
+<meta property="og:image" content="https://ridel68.github.io/dime/images/avatar.jpg">
+<meta property="og:url" content="https://ridel68.github.io/dime/">
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-	.gm-ui-hover-effect{opacity:.6}
-	.gm-ui-hover-effect:hover{opacity:1}
-	</style>
-<style>
-	.gm-style .gm-style-cc span,.gm-style .gm-style-cc a,.gm-style .gm-style-mtc div{font-size:10px;box-sizing:border-box}
-	</style>
-<style>
-	@media print {  
-		.gm-style .gmnoprint, .gmnoprint {    display:none  }}@media screen {  .gm-style .gmnoscreen, .gmnoscreen {    display:none  }}
-	</style>
-<style>
-	.gm-style-pbc{
-		transition:opacity ease-in-out;
-		background-color:rgba(0,0,0,0.45);
-		text-align:center
-	}
-	.gm-style-pbt{
-		font-size:22px;
-		color:white;
-		font-family:Roboto,Arial,sans-serif;
-		position:relative;
-		margin:0;
-		top:50%;
-		-webkit-transform:translateY(-50%);
-		-ms-transform:translateY(-50%);
-		transform:translateY(-50%)
-	}
+:root{
+  --bg:#0e0e10; --panel:#17171a; --line:#2a2a2f; --text:#ece9e4; --muted:#a09d97;
+  --accent:#ff4d1c; --accent-2:#ff9a73;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 1rem/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+section{padding:96px 0}
+.eyebrow{font:500 .8rem/1 "Space Grotesk",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+h2{font-size:clamp(2rem,4.5vw,3.2rem);margin-bottom:40px;letter-spacing:-.02em}
+.btn{display:inline-block;padding:14px 26px;border-radius:8px;font:500 .95rem "Space Grotesk",sans-serif;text-decoration:none;border:1.5px solid var(--accent);transition:.2s}
+.btn.primary{background:var(--accent);color:#120a02}
+.btn.primary:hover{background:var(--accent-2);border-color:var(--accent-2)}
+.btn.ghost{border-color:#555;color:var(--text)}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px}
+
+/* Navegación */
+header{position:sticky;top:0;z-index:20;background:rgba(14,14,16,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font:700 1.15rem "Space Grotesk",sans-serif;text-decoration:none;letter-spacing:-.01em}
+.brand span{color:var(--accent)}
+nav ul{display:flex;gap:28px;list-style:none;align-items:center}
+nav a{text-decoration:none;color:var(--muted);font-size:.92rem;transition:.2s}
+nav a:hover{color:var(--accent)}
+.nav .btn{padding:9px 18px;font-size:.88rem}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:6px;padding:7px 12px;font-size:1rem;cursor:pointer}
+
+/* Hero */
+.hero{padding:72px 0 88px;background:radial-gradient(900px 500px at 78% 40%,rgba(255,77,28,.14),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hello{color:var(--muted);font-size:1.05rem;margin-bottom:6px}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);letter-spacing:-.03em;margin-bottom:10px}
+.role{font:700 clamp(1.3rem,2.6vw,1.9rem) "Space Grotesk",sans-serif;color:var(--accent);margin-bottom:20px}
+.lead{max-width:520px;color:var(--muted);margin-bottom:30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);background:var(--panel);border:1px solid var(--line);border-radius:12px;max-width:620px}
+.stats div{padding:18px 16px;border-right:1px solid var(--line)}
+.stats div:last-child{border:0}
+.stats b{display:block;font:700 1.6rem "Space Grotesk",sans-serif;color:var(--accent)}
+.stats small{color:var(--muted);font-size:.78rem;line-height:1.3;display:block}
+.portrait{justify-self:center;position:relative;width:min(380px,100%)}
+.portrait::before{content:"";position:absolute;inset:8% -6% -6% 10%;border-radius:50%;background:#1b1b1f;z-index:0}
+.portrait img{position:relative;z-index:1;border-radius:20px;width:100%;filter:grayscale(.15) contrast(1.03);border:1px solid var(--line)}
+
+/* Servicios */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px;transition:.2s}
+.card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.card h3{font-size:1.2rem;margin-bottom:12px;color:var(--accent)}
+.card ul{list-style:none;color:var(--muted);font-size:.94rem}
+.card li{padding:4px 0;border-bottom:1px dashed #26262b}
+.card li:last-child{border:0}
+
+/* Portafolio */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.filters button{background:none;border:1px solid var(--line);color:var(--muted);padding:8px 18px;border-radius:99px;font:500 .88rem Inter,sans-serif;cursor:pointer;transition:.2s}
+.filters button:hover,.filters button.on{border-color:var(--accent);color:#120a02;background:var(--accent)}
+.grid{columns:4;column-gap:14px}
+.work{position:relative;display:block;width:100%;break-inside:avoid;margin-bottom:14px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff;cursor:pointer;padding:0}
+.work img{width:100%;height:auto;transition:.4s}
+.work:hover img{transform:scale(1.05)}
+.work span{position:absolute;inset:auto 0 0 0;padding:34px 14px 14px;background:linear-gradient(transparent,rgba(0,0,0,.88));color:#fff;font:500 .88rem "Space Grotesk",sans-serif;text-align:left;opacity:0;transition:.25s}
+.work:hover span,.work:focus-visible span{opacity:1}
+.work.hide{display:none}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--text);width:min(860px,92vw);padding:0;margin:auto}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+.modal{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.modal img{width:100%;height:100%;max-height:70vh;object-fit:contain;background:#fff}
+.modal div{padding:30px}
+.modal h3{font-size:1.5rem;margin-bottom:8px}
+.modal .tag{color:var(--accent);font-size:.85rem;margin-bottom:14px}
+.modal p{color:var(--muted);margin-bottom:10px}
+.close{position:absolute;top:10px;right:12px;background:#000a;border:1px solid #555;color:#fff;border-radius:50%;width:36px;height:36px;font-size:1.1rem;cursor:pointer}
+
+.videos{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:18px;align-items:start}
+.vid{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.vid video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.vid.vert video{aspect-ratio:9/16}
+.vid h3{font-size:1.1rem;padding:16px 20px 4px}
+.vid p{color:var(--muted);font-size:.9rem;padding:0 20px 18px}
+
+/* Trayectoria */
+.cols{display:grid;grid-template-columns:1.25fr 1fr;gap:56px}
+.tl{list-style:none;border-left:2px solid var(--line);padding-left:26px}
+.tl li{position:relative;padding-bottom:26px}
+.tl li::before{content:"";position:absolute;left:-33px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
+.tl time{font:500 .8rem "Space Grotesk",sans-serif;color:var(--accent);letter-spacing:.05em}
+.tl h4{font-size:1.1rem;margin:4px 0 2px}
+.tl em{color:var(--muted);font-style:normal;font-size:.9rem}
+.tl p{color:var(--muted);font-size:.93rem;margin-top:6px}
+.col-title{font-size:1.5rem;margin-bottom:26px}
+.logro{display:inline-block;margin-top:8px;font-size:.82rem;color:var(--accent-2);background:rgba(255,77,28,.1);border:1px solid rgba(255,77,28,.3);border-radius:6px;padding:3px 10px}
+
+/* Contacto */
+.contact{background:var(--accent);color:#120a02;border-radius:22px;padding:56px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.contact h2{margin:0 0 12px;color:#120a02}
+.contact p{max-width:440px}
+.contact ul{list-style:none;font:500 1.05rem "Space Grotesk",sans-serif}
+.contact li{padding:8px 0;border-bottom:1px solid rgba(0,0,0,.2)}
+.contact a{text-decoration:none}
+.contact a:hover{text-decoration:underline}
+.contact .btn{border-color:#120a02;background:#120a02;color:var(--text);margin-top:22px}
+.contact .btn:hover{background:#2a1a0c}
+footer{padding:36px 0;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);margin-top:96px}
+
+@media (max-width:900px){
+  .hero .wrap,.cols,.contact{grid-template-columns:1fr}
+  .services{grid-template-columns:1fr 1fr}
+  .grid{columns:2}
+  .videos{grid-template-columns:1fr}
+  .portrait{order:-1;width:min(280px,70%)}
+  .modal{grid-template-columns:1fr}
+  .menu-btn{display:block}
+  nav ul{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--bg);padding:18px;border-bottom:1px solid var(--line);gap:16px}
+  nav ul.open{display:flex}
+  .contact{padding:34px 24px}
+}
+@media (max-width:560px){
+  .services{grid-template-columns:1fr}
+  .grid{columns:1}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats div:nth-child(2){border-right:0}
+  .stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  section{padding:68px 0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
-<style>
-	.gm-style img{
-		max-width: none;
-	}
-	.gm-style {
-		font: 400 11px Roboto, Arial, sans-serif;
-		text-decoration: none;
-	}
-	</style>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Ricardo Delgadillo: diseñador gráfico, docente universitario y coordinador académico. Branding, packaging, diseño editorial, web y 3D. Managua, Nicaragua.">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="es_NI">
-    <meta property="og:title" content="Ricardo Delgadillo | Diseñador gráfico y docente universitario">
-    <meta property="og:description" content="Más de 30 años en diseño gráfico y más de 15 en docencia universitaria. Portafolio y CV.">
-    <meta property="og:url" content="https://ridel68.github.io/dime/">
-    <meta property="og:image" content="https://ridel68.github.io/dime/images/banner/avatar.jpg">
-    <meta name="author" content="Ricardo Delgadillo Garcia">
-
-    <!-- Template Title
-    ==================================================================-->
-    <title>Ricardo Delgadillo | Diseñador gráfico y docente universitario</title>
-
-    <!-- Favicon Icon
-    ==================================================================-->
-    <link rel="shortcut icon" href="images/components/iconoridel.png" type="image/x-icon">
-    <link rel="shortcut icon" href="images/components/iconoridel72x72.png" type="image/x-icon">
-    <link rel="shortcut icon" href="images/components/iconoridel.png" type="image/x-icon">
-
-    <!-- Google Font
-    ==================================================================-->
-    <link href="css/css_002.css" rel="stylesheet">
-
-    <!-- Font-awesome css
-    ==================================================================-->
-    <link rel="stylesheet" href="css/themify-icons.css">
-    <link rel="stylesheet" href="css/ie7.css">
-    <link rel="stylesheet" href="css/owl.css">
-
-    <!-- Datepicker css
-    ==================================================================-->
-    <link rel="stylesheet" href="css/prettyPhoto.css">
-
-    <!-- Animate css
-    ==================================================================-->
-    <link rel="stylesheet" href="css/animate.css">
-
-    <!-- Color Switcher css
-    ==================================================================-->
-    <link rel="stylesheet" href="css/color-switcher.css">
-
-    <!-- Style css
-    ==================================================================== -->
-    <link rel="stylesheet" href="css/style.css">
-
-    <!--[if lt IE 9]>
-    <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-    <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-    <![endif]-->
-<link rel="stylesheet" id="colors" href="css/default.css" type="text/css">
-<link rel="stylesheet" href="css/color-switcher.css" type="text/css">
-<script type="text/javascript" charset="UTF-8" src="js/common.js"></script>
-<script type="text/javascript" charset="UTF-8" src="js/util.js"></script>
-<!--<script type="text/javascript" charset="UTF-8" src="js/map.js"></script>-->
-<script type="text/javascript" charset="UTF-8" src="js/marker.js"></script>
-<script type="text/javascript" charset="UTF-8" src="js/onion.js"></script>
-<script type="text/javascript" charset="UTF-8" src="js/stats.js"></script>
-<!--<script type="text/javascript" charset="UTF-8" src="js/controls.js"></script>-->
-
 </head>
+<body>
 
-<body data-spy="scroll" data-target=".navbar" data-offset="90" style="margin-bottom: 36px !important;" cz-shortcut-listen="true">
-<!-- Preloader start -->
-<div id="resume-preloader-container" style="display: none;">
-    <div class="resume-preloader">
-        <span></span>
-    </div>
-</div>
-<!-- Preloader End -->
-
-<!-- Header Area Start -->
-<header class="header-area" id="home">
-    <div class="intro-area">
-        <div class="avatar-info">
-            <figure class="avatar-img">
-                <img src="images/banner/tavatar1.png" alt="Retrato de Ricardo Delgadillo">
-            </figure>
-            <h1 class="avatar-name">Ricardo Delgadillo</h1>
-            <span class="avatar-title">Diseñador gráfico y docente universitario</span>
-        </div> <!--Avatar info end-->
-        <div class="avatar-contact">
-            <div class="a-contact-wrap">
-                <div class="contact-card">
-                    <span class="ti-location-pin"></span>
-                    <h4>Locación</h4>
-                    <p>Managua, Nicaragua</p>
-                </div>
-                <div class="contact-card">
-                    <span class="ti-comments-smiley"></span>
-                    <h4>Email</h4>
-                    <p><a href="mailto:rdelgadillog@gmail.com">rdelgadillog@gmail.com</a></p>
-                </div>
-                <div class="contact-card">
-                    <span class="ti-world"></span>
-                    <h4>Web</h4>
-                    <p><a href="https://ridel68.github.io/ridelCV/" target="_blank">RidelCV</a></p>
-                </div>
-                <div class="contact-card">
-                    <span class="ti-headphone-alt"></span>
-                    <h4>Teléfono</h4>
-                    <p><a href="tel:+50557692305">505-5769-2305</a></p>
-                </div>
-            </div>
-        </div>
-    </div> <!--Intro Area End-->
-    <!-- Header Area End -->
-    <div class="main-menu-wrap">
-        <nav class="navbar navbar-expand-md">
-            <div class="container">
-                <a href="#" class="navbar-brand"><img src="images/components/logo.png" alt="Logotipo de Ridel"></a>
-                <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="ti-menu"></span>
-                </button>
-                <div class="collapse navbar-collapse text-center" id="navbarNav">
-                    <ul class="navbar-nav ml-auto">
-                        <li class="smooth-menu">
-                            <a class="nav-link active" href="#home">Inicio <span class="sr-only">(current)</span></a>
-                        </li>
-                        <li class="smooth-menu">
-                            <a class="nav-link" href="#about">Sobre mí</a>
-                        </li>
-                        <li class="smooth-menu">
-                            <a class="nav-link" href="#resume">Resumen</a>
-                        </li>
-                        <li class="smooth-menu">
-                            <a class="nav-link" href="#service">Servicios</a>
-                        </li>
-                        <li class="smooth-menu">
-                            <a class="nav-link" href="#portfolio">Portfolio</a>
-                        </li>
-                        <li class="smooth-menu">
-                            <a class="nav-link" href="#contact">Contacto</a>
-                        </li>
-                    </ul>
-                </div>
-                <!-- Navbar Collapse End -->
-            </div>
-        </nav>
-    </div>
+<header>
+  <div class="wrap nav">
+    <a href="#inicio" class="brand">Ridel<span>.</span></a>
+    <nav aria-label="Principal">
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+      <ul id="menu">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#portafolio">Portafolio</a></li>
+        <li><a href="#reel">Reel</a></li>
+        <li><a href="#trayectoria">Trayectoria</a></li>
+        <li><a href="#contacto" class="btn primary">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
-<!-- Header Area Start -->
 
-<!-- About Area Start -->
-<section class="about-section" id="about">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-5 col-sm-5">
-                <div class="about-figure">
-                    <figure class="about-img">
-                        <img src="images/banner/avatar.jpg" alt="Ricardo Delgadillo">
-                    </figure>
-                </div>
-            </div>
-            <div class="col-lg-7 col-sm-7">
-                <div class="about-details clearfix">
-                    <div class="about-info">
-                        <span>Hola, </span>
-                        <h3 class="about-title">Soy Ricardo Delgadillo
-                            <span> Diseñador gráfico, docente y coordinador académico. Vivo en Managua.</span></h3>
-                        <p>Licenciado en Diseño Gráfico por la UPOLI, con maestría en Gerencia de Marketing y Publicidad por la UNP (finalizada, en proceso de titulación) y postgrados en Gerencia de Mercadeo y Publicidad (UAM, con profesores del Tecnológico de Monterrey) y en Diseño de Identidad Corporativa (UCA).<br>Más de 30 años de experiencia en diseño y más de 15 en docencia universitaria. He coordinado carreras de Diseño Gráfico, Marketing y Comunicación, y hoy soy docente de planta en UNICA-FADA (Cinema 4D y Adobe Creative Suite). Mi trabajo en diseño incluye páginas web, identidades corporativas, publicaciones editoriales, packaging y campañas publicitarias BTL, tanto in-house (ESKIMO, Lotería Nacional, Panzyma Laboratories) como en agencia (DDB Nicaragua) y como freelance para marcas como restaurante El Eskimo, La Crema Batida, UCA, Kola Shaler y Quimvetsa, entre otras.</p>
-                    </div>
-                    <div class="skill">
-                        <!-- progress start -->
-                        <div class="progress">
-                            <div class="meta">Diseño Publicitario</div>
-                            <div class="progress-bar wow fadeInLeft" data-wow-delay=".3s" data-progress="95%" style="width: 95%; visibility: hidden; animation-delay: 0.3s; animation-name: none;"><span>95%</span>
-                            </div>
-                        </div>
-                        <!-- progress end -->
-
-                        <!-- progress start -->
-                        <div class="progress">
-                            <div class="meta">Diseño web</div>
-                            <div class="progress-bar wow fadeInLeft" data-wow-delay=".5s" data-progress="75%" style="width: 75%; visibility: hidden; animation-delay: 0.5s; animation-name: none;"><span>75%</span>
-                            </div>
-                        </div>
-                        <!-- progress end -->
-
-                        <!-- progress start -->
-                        <div class="progress">
-                            <div class="meta">Branding y Packaging</div>
-                            <div class="progress-bar wow fadeInLeft" data-wow-delay=".7s" data-progress="98%" style="width: 98%; visibility: hidden; animation-delay: 0.7s; animation-name: none;"><span>98%</span>
-                            </div>
-                        </div>
-                        <!-- progress end -->
-
-                        <!-- progress start -->
-                        <div class="progress">
-                            <div class="meta">Marketing Digital</div>
-                            <div class="progress-bar wow fadeInLeft" data-wow-delay="1s" data-progress="95%" style="width: 95%; visibility: hidden; animation-delay: 1s; animation-name: none;"><span>95%</span>
-                            </div>
-                        </div>
-                        <!-- progress end -->
-                    </div>
-                    <!--Skill End-->
-                    <div class="cv-downlaod">
-                        <a href="doc/CVridel_2026.pdf" class="custom-btn" download>Descargar CV</a>
-                    </div>
-                </div>
-            </div>
-        </div>
+<main id="inicio">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="hello">Hola, soy</p>
+      <h1>Ricardo Delgadillo</h1>
+      <p class="role">Diseñador gráfico y docente universitario</p>
+      <p class="lead">Diseño marcas, packaging, publicaciones y sitios web, y formo a nuevos diseñadores. He coordinado carreras de Diseño Gráfico, Marketing y Comunicación. Vivo en Managua, Nicaragua.</p>
+      <div class="cta">
+        <a class="btn primary" href="#contacto">Trabajemos juntos</a>
+        <a class="btn ghost" href="doc/CVridel_2026.pdf" download>Descargar CV</a>
+      </div>
+      <div class="stats" role="list">
+        <div role="listitem"><b>30+</b><small>años en diseño gráfico</small></div>
+        <div role="listitem"><b>15+</b><small>años en docencia universitaria</small></div>
+        <div role="listitem"><b>3</b><small>carreras con diseño curricular</small></div>
+        <div role="listitem"><b>1.º</b><small>en matrícula, 1S2023 (UCA)</small></div>
+      </div>
     </div>
+    <div class="portrait"><img src="images/avatar.jpg" alt="Retrato de Ricardo Delgadillo" width="337" height="415"></div>
+  </div>
 </section>
-<!--About Section Start-->
 
-<!--Resume Section Start-->
-<section class="resume-section section-padding" id="resume">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12">
-                <div class="section-intro">
-                    <span class="ti-bar-chart"></span>
-                    <h2 class="section-title">Resumen</h2>
-                    <p>Educación y Experiencia</p>
-                </div>
-            </div>
-        </div>
-        <div class="row">
-            <!-- Education -->
-            <div class="col-lg-6 col-sm-6 col-xs-12">
-                <div class="education">
-                    <h3 class="resume-title"><span class="ti-pencil"></span>Educación</h3>
-                    <ul class="certificate-collum resume-list">
-                        <li class="single-resume">
-                            <span class="duration">Oct 2020 - Oct 2022</span>
-                            <h4 class="resume-heading">Maestría en Gerencia de Marketing y Publicidad
-                                <small>Universidad Nacional Politécnica | UNP</small>
-                            </h4>
-                            <p>Finalizada, en proceso de titulación.</p>
-                        </li>
-                        <li class="single-resume">
-                            <span class="duration">Sep 2006 - Dic 2006</span>
-                            <h4 class="resume-heading">Diseño de Identidad Corporativa
-                                <small>Universidad Centroamericana | UCA</small>
-                            </h4>
-                            <p>Impartido por la Facultad de Ciencia, Tecnología y Ambiente.</p>
-                        </li>
-                        <li class="single-resume">
-                            <span class="duration">Ene 2003 - Abr 2003</span>
-                            <h4 class="resume-heading">Gerencia de Mercadeo y Publicidad
-                                <small>Universidad Americana | UAM</small>
-                            </h4>
-                            <p>Impartido por profesores del Instituto Tecnológico y de Estudios Superiores de Monterrey, México.</p>
-                        </li>
-                        <li class="single-resume">
-                            <span class="duration">1993 - 1998</span>
-                            <h4 class="resume-heading">Licenciatura en Diseño Gráfico
-                                <small>Universidad Politécnica | UPOLI</small>
-                            </h4>
-                            <p>Miembro de la primera cohorte de estudiantes de la licenciatura en Diseño Gráfico en Nicaragua.</p>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <!-- Experience -->
-            <div class="col-lg-6 col-sm-6 col-xs-12">
-                <div class="experience">
-                    <h3 class="resume-title"><span class="ti-briefcase"></span>Experiencia</h3>
-                    <ul class="certificate-collum resume-list">
-                        <li class="single-resume">
-                            <span class="duration">1S2024 - a la fecha</span>
-                            <h4 class="resume-heading">Docente Universitario
-                                <small>UNICA-FADA</small>
-                            </h4>
-                            <p>Docente de planta desde 1S2026 (horario desde 1S2024). Talleres de Modelado Digital I a IV (Cinema 4D) y Talleres de Diseño Digital (Photoshop e InDesign). Elaboración de programas por competencia.</p>
-                        </li>
-                        <li class="single-resume">
-                            <span class="duration">May 2024 - Feb 2026</span>
-                            <h4 class="resume-heading">Coordinador de carreras
-                                <small>UCC</small>
-                            </h4>
-                            <p>Coordinación de Marketing y Publicidad, Diseño Gráfico y Publicitario, y Comunicación Empresarial y Relaciones Públicas. Elaboración de los documentos de Diseño Curricular de las tres carreras y modernización de los planes de estudio de Diseño Gráfico, Comunicación y Marketing.</p>
-                        </li>
-                        <li class="single-resume">
-                            <span class="duration">2020 - 2023</span>
-                            <h4 class="resume-heading">Coordinador de la carrera de Diseño Gráfico
-                                <small>Universidad Centroamericana | UCA</small>
-                            </h4>
-                            <p>Gestión académica y del personal docente. Lideró el equipo que llevó la carrera al primer lugar de matrícula en el primer semestre de 2023.</p>
-                        </li>
-                        <li class="single-resume">
-                            <span class="duration">Feb 2009 - 2020</span>
-                            <h4 class="resume-heading">Docente Universitario
-                                <small>Universidad Centroamericana | UCA</small>
-                            </h4>
-                            <p>Docente, tutor y evaluador de formas de culminación de estudios. Clases presenciales y virtuales. Revisión y actualización de 10 programas de asignaturas (2018-2020).</p>
-                        </li>
-                        <li class="single-resume">
-                            <span class="duration">2016 - a la fecha</span>
-                            <h4 class="resume-heading">Creativo Publicitario Freelance
-                                <small>Independiente</small>
-                            </h4>
-                            <p>Diseño gráfico para restaurantes, hoteles y organizaciones no gubernamentales.</p>
-                        </li>
-                        <li class="single-resume">
-                            <span class="duration">2014 - 2016</span>
-                            <h4 class="resume-heading">Diseñador gráfico in-house
-                                <small>Panzyma Laboratories, S.A.</small>
-                            </h4>
-                            <p>Packaging, diseño editorial y marketing digital. Rediseño del packaging de Panzyma Laboratories y QUIMVETSA.</p>
-                        </li>
-                        <li class="single-resume">
-                            <span class="duration">2008 - 2009</span>
-                            <h4 class="resume-heading">Diseñador publicitario y editorial
-                                <small>DDB Nicaragua</small>
-                            </h4>
-                            <p>Cuentas nacionales e internacionales.</p>
-                        </li>
-                        <li class="single-resume">
-                            <span class="duration">Jun 1999 - Sep 2007</span>
-                            <h4 class="resume-heading">Creativo Gráfico
-                                <small>ESKIMO, S.A.</small>
-                            </h4>
-                            <p>In house: packaging, visual merchandising para heladerías, material POP para los diferentes canales de venta y liderazgo del sitio web con e-commerce (eskimo.com.ni).</p>
-                        </li>
-                        <li class="single-resume">
-                            <span class="duration">Mar 1996 - Jun 1999</span>
-                            <h4 class="resume-heading">Diseñador-Técnico de preprensa digital
-                                <small>EDITRONIC, S.A.</small>
-                            </h4>
-                            <p>Asistencia a la dirección técnica, atención al cliente, diseño publicitario y editorial, y separación de colores.</p>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
+<section id="servicios">
+  <div class="wrap">
+    <p class="eyebrow">Qué hago</p>
+    <h2>Servicios</h2>
+    <div class="services">
+      <article class="card"><h3>Branding</h3><ul><li>Estrategia y consultoría</li><li>Auditoría de marca</li><li>Naming</li><li>Diseño de identidad</li><li>Material corporativo</li><li>Packaging</li></ul></article>
+      <article class="card"><h3>Digital</h3><ul><li>Diseño UX/UI</li><li>Webs corporativas</li><li>Modelado 3D y animación</li><li>Marketing digital</li><li>Gestión de redes sociales</li></ul></article>
+      <article class="card"><h3>Editorial</h3><ul><li>Diseño y maquetación impresa o digital</li><li>Catálogos</li><li>Revistas, libros y boletines</li><li>Infografías</li></ul></article>
+      <article class="card"><h3>Creatividad</h3><ul><li>Comunicación visual</li><li>Gráfica publicitaria</li><li>Campañas digitales</li><li>Marketing de contenidos</li></ul></article>
+      <article class="card"><h3>Merchandising</h3><ul><li>Visual merchandising</li><li>Material POP</li><li>Diseño de stands para feria</li><li>Escaparates</li></ul></article>
+      <article class="card"><h3>Docencia y formación</h3><ul><li>Cinema 4D y modelado digital</li><li>Photoshop e InDesign</li><li>Diseño curricular por competencias</li><li>Asesoría académica</li></ul></article>
     </div>
+  </div>
 </section>
-<!--Resume Section End-->
 
-<section class="service-section section-padding" id="service">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12">
-                <div class="section-intro">
-                    <span class="ti-user"></span>
-                    <h2 class="section-title">Servicios</h2>
-                    <p>Mis servicios</p>
-                </div>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-lg-4 col-sm-6">
-                <div class="single-service">
-                    <span class="ti-stats-up"></span>
-                    <h3 class="service-heading">Digital</h3>
-                    <p><ul>
-                        <li>Diseño de experiencia UX</li>
-                        <li>Diseño de interfaces UI</li>
-                        <li>Desarrollo Frontend</li>
-                        <li>Webs corporativas</li>
-                        <li>Modelación 3D</li>
-                        <li>Animación 2D</li>
-                        <li>Marketing digital</li>
-                    </ul></p>
-                </div>
-            </div>
-            <div class="col-lg-4 col-sm-6">
-                <div class="single-service">
-                    <span class="ti-announcement"></span>
-                    <h3 class="service-heading">Branding</h3>
-                    <p>
-                        <ul>
-                            <li>Estrategia y consultoría</li>
-                            <li> Auditoría de marca</li>
-                            <li> Naming</li>
-                            <li> Diseño de identidad</li>
-                            <li> Material corporativo</li>
-                            <li> Packaging</li>
-                            <li> Diseño para eventos</li>
-                        </ul>
-
-
-                    </p>
-                </div>
-            </div>
-            <div class="col-lg-4 col-sm-6">
-                <div class="single-service">
-                    <span class="ti-light-bulb"></span>
-                    <h3 class="service-heading">Creatividad</h3>
-                    <p><ul>
-                        <li>Comunicación visual</li>
-                        <li>Cartelería</li>
-                        <li>Gráfica publicitaria</li>
-                        <li>Marketing de contenidos</li>
-                        <li>Campañas digitales</li>
-                    </ul></p>
-                </div>
-            </div>
-            <div class="col-lg-4 col-sm-6">
-                <div class="single-service">
-                    <span class="ti-package"></span>
-                    <h3 class="service-heading">Merchandising<i class="mdi mdi-view-dashboard-outline:"></i></h3>
-                    <p><ul>
-                        <li>Diseño y montaje de escaparates</li>
-                        <li>Visual merchandising interior</li>
-                        <li>Comunicación comercial</li>
-                        <li>Diseño de stand para feria</li>
-                    </ul></p>
-                </div>
-            </div>
-            <div class="col-lg-4 col-sm-6">
-                <div class="single-service">
-                    <span class="ti-pulse"></span>
-                    <h3 class="service-heading">Gestión de Redes Sociales</h3>
-                    <p><ul>
-                        <li>Monitorización de marca</li>
-                        <li>Contenidos para redes sociales</li>
-                        <li>Creación y configuración de perfiles</li>
-                        <li>Fotografía</li>
-                        <li>Video</li>
-                        <li>Planning</li>
-                        <li>Generación de Leads</li>
-                    </ul></p>
-                </div>
-            </div>
-            <div class="col-lg-4 col-sm-6">
-                <div class="single-service">
-                    <span class="ti-support"></span>
-                    <h3 class="service-heading">Editorial</h3>
-                    <p>
-                        <ul>
-                            <li>Diseño y maquetación impresa o digital</li>
-                            <li>Catálogo de productos o servicios</li>
-                            <li>Infografías</li>
-                            <li>Productos editoriales
-                                <li>Revistas</li>
-                                <li>Libros</li>
-                                <li>Periódicos</li>
-                                <li>Boletines</li>
-                            </li>
-                            
-
-                        </ul>
-                    </p>
-                </div>
-            </div>
-        </div>
+<section id="portafolio">
+  <div class="wrap">
+    <p class="eyebrow">Trabajo seleccionado</p>
+    <h2>Portafolio</h2>
+    <div class="filters" role="group" aria-label="Filtrar proyectos">
+      <button class="on" data-f="*">Todo</button>
+      <button data-f="branding">Branding</button>
+      <button data-f="diseno">Diseño</button>
+      <button data-f="web">Web</button>
+      <button data-f="3d">3D</button>
+      <button data-f="marketing">Marketing</button>
     </div>
+    <div class="grid" id="grid"></div>
+  </div>
 </section>
-<!--Service Section Start-->
 
-<section class="work-process section-padding" data-stellar-background-ratio="0.5" style="background-position: 0% -1701.13px;">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12">
-                <h2 class="section-title">Flujo de trabajo</h2>
-                <div class="work-wrap">
-                    <div class="single-step">
-                        <span class="step-shape">01</span>
-                        <h3 class="step-title">Idear</h3>
-                    </div> <!--Single Step End-->
-                    <div class="single-step">
-                        <span class="step-shape">02</span>
-                        <h3 class="step-title">Planear</h3>
-                    </div> <!--Single Step End-->
-                    <div class="single-step">
-                        <span class="step-shape">03</span>
-                        <h3 class="step-title">Diseñar</h3>
-                    </div> <!--Single Step End-->
-                    <div class="single-step">
-                        <span class="step-shape">04</span>
-                        <h3 class="step-title">Desarrollar</h3>
-                    </div> <!--Single Step End-->
-                    <div class="single-step">
-                        <span class="step-shape">05</span>
-                        <h3 class="step-title">Marketing</h3>
-                    </div> <!--Single Step End-->
-                </div>
-            </div>
-        </div>
+<section id="reel">
+  <div class="wrap">
+    <p class="eyebrow">En movimiento</p>
+    <h2>Reel y animación</h2>
+    <div class="videos">
+      <figure class="vid vert"><video controls preload="metadata" playsinline aria-label="Reel de Ricardo Delgadillo"><source src="video/02reel.mp4" type="video/mp4"></video><h3>Reel</h3><p>Selección de animación y edición de video.</p></figure>
+      <figure class="vid"><video controls preload="metadata" playsinline aria-label="Portafolio animado de Ricardo Delgadillo"><source src="video/01portafolioridel_2.mp4" type="video/mp4"></video><h3>Portafolio animado</h3><p>Recorrido animado por proyectos de diseño y 3D.</p></figure>
     </div>
+  </div>
 </section>
-<!--Resume Section End-->
 
-<!--Portfolio Section Start-->
-<section class="portfolio-section section-padding" id="portfolio">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12">
-                <div class="section-intro">
-                    <span class="ti-briefcase"></span>
-                    <h2 class="section-title">Portfolio</h2>
-                    <p>Mi Portfolio</p>
-                </div>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-lg-12">
-                <div class="portfolio-menu">
-                    <ul>
-                        <li class="active" data-filter="*"><a href="#">Todo</a>
-                        </li>
-                        <li data-filter=".ca1" class=""><a href="#">Branding</a>
-                        </li>
-                        <li data-filter=".ca2" class=""><a href="#">Diseño</a>
-                        </li>
-                        <li data-filter=".ca3" class=""><a href="#">Web</a>
-                        </li>
-                        <li data-filter=".ca4"><a href="#">Marketing</a>
-                        </li>
-                    </ul>
-                    <!--<h3>En Construcción</h3>-->
-                </div>
-                <div class="grid" style="position: relative; height: 524px;">
-                    <div class="grid-item ca2 ca4" style="position: absolute; left: 0px; top: 0px;">
-                        <div class="grid-inner">
-                            <img src="images/portfolio/pt9.png" alt="Informe ProNicaragua">
-                            <div class="port-hover">
-                                <h4 class="project-title">Informe ProNicaragua</h4>
-                                <a href="#" class="port-popup" data-toggle="modal" data-target="#modal-1"><span class="ti-plus"></span></a>
-                            </div>
-                        </div> <!--Grid Inner End-->
-                        <div class="modal fade" id="modal-1" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
-                            <div class="modal-dialog modal-dialog-centered" role="document">
-                                <div class="modal-content">
-                                    <div class="modal-body">
-                                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                                            <span aria-hidden="true">×</span>
-                                        </button>
-                                        <div class="row">
-                                            <div class="col-lg-5 col-sm-5">
-                                                <img src="images/portfolio/pt9.png" alt="Informe ProNicaragua">
-                                            </div>
-                                            <div class="col-lg-7 col-sm-7">
-                                                <div class="demo-details">
-                                                    <span class="date">Fecha: Julio 2007</span>
-                                                    <h3 class="project-heading">Informe ProNicaragua</h3>
-                                                    <h5 class="category">Categoría: Branding, Diseño Editorial</h5>
-                                                    <p>El diseño editorial de una publicación corporativa es una mezcla fascinante de creatividad gráfica, comunicación visual, publicidad y acción comercial.</p>
-                                                    <p>En este proyecto se elaboró desde la portada hasta los gráficos contenidos en la publicación, así como el retoque fotográfico.</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div> <!--Modal End-->
-                    </div> <!--Grid Item End-->
-                    <div class="grid-item ca2 ca4" style="position: absolute; left: 276px; top: 0px;">
-                        <div class="grid-inner">
-                            <img src="images/portfolio/pt10.png" alt="Kola Shaler">
-                            <div class="port-hover">
-                                <h4 class="project-title">Kola Shaler</h4>
-                                <a href="#" class="port-popup" data-toggle="modal" data-target="#modal-2"><span class="ti-plus"></span></a>
-                            </div>
-                        </div> <!--Grid Inner End-->
-                        <div class="modal fade" id="modal-2" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
-                            <div class="modal-dialog modal-dialog-centered" role="document">
-                                <div class="modal-content">
-                                    <div class="modal-body">
-                                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                                            <span aria-hidden="true">×</span>
-                                        </button>
-                                        <div class="row">
-                                            <div class="col-lg-5 col-sm-5">
-                                                <img src="images/portfolio/pt10.png" alt="Kola Shaler">
-                                            </div>
-                                            <div class="col-lg-7 col-sm-7">
-                                                <div class="demo-details">
-                                                    <h3 class="project-heading">Kola Shaler</h3>
-                                                    <h5 class="category">Categoría: Diseño, Marketing</h5>
-                                                    <p>Gráfica publicitaria para la marca Kola Shaler.</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div> <!--Modal End-->
-                    </div><!--Grid Item End-->
-                    <div class="grid-item ca1 ca2" style="position: absolute; left: 552px; top: 0px;">
-                        <div class="grid-inner">
-                            <img src="images/portfolio/pt8.png" alt="Manual de identidad corporativa Quimvetsa">
-                            <div class="port-hover">
-                                <h4 class="project-title">Manual de identidad Quimvetsa</h4>
-                                <a href="#" class="port-popup" data-toggle="modal" data-target="#modal-3"><span class="ti-plus"></span></a>
-                            </div>
-                        </div> <!--Grid Inner End-->
-                        <div class="modal fade" id="modal-3" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
-                            <div class="modal-dialog modal-dialog-centered" role="document">
-                                <div class="modal-content">
-                                    <div class="modal-body">
-                                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                                            <span aria-hidden="true">×</span>
-                                        </button>
-                                        <div class="row">
-                                            <div class="col-lg-5 col-sm-5">
-                                                <img src="images/portfolio/pt8.png" alt="Manual de identidad corporativa Quimvetsa">
-                                            </div>
-                                            <div class="col-lg-7 col-sm-7">
-                                                <div class="demo-details">
-                                                    <h3 class="project-heading">Manual de identidad corporativa Quimvetsa</h3>
-                                                    <h5 class="category">Categoría: Branding, Diseño Editorial</h5>
-                                                    <p>Manual de identidad corporativa de Quimvetsa: composición, fotografía corporativa y aplicaciones de marca.</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div> <!--Modal End-->
-                    </div><!--Grid Item End-->
-                    <div class="grid-item ca3" style="position: absolute; left: 829px; top: 0px;">
-                        <div class="grid-inner">
-                            <img src="images/portfolio/pt7.png" alt="Sitio web institucional">
-                            <div class="port-hover">
-                                <h4 class="project-title">Sitio web institucional</h4>
-                                <a href="#" class="port-popup" data-toggle="modal" data-target="#modal-4"><span class="ti-plus"></span></a>
-                            </div>
-                        </div> <!--Grid Inner End-->
-                        <div class="modal fade" id="modal-4" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
-                            <div class="modal-dialog modal-dialog-centered" role="document">
-                                <div class="modal-content">
-                                    <div class="modal-body">
-                                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                                            <span aria-hidden="true">×</span>
-                                        </button>
-                                        <div class="row">
-                                            <div class="col-lg-5 col-sm-5">
-                                                <img src="images/portfolio/pt7.png" alt="Sitio web institucional">
-                                            </div>
-                                            <div class="col-lg-7 col-sm-7">
-                                                <div class="demo-details">
-                                                    <h3 class="project-heading">Sitio web institucional</h3>
-                                                    <h5 class="category">Categoría: Web</h5>
-                                                    <p>Diseño de sitio web institucional.</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div> <!--Modal End-->
-                    </div><!--Grid Item End-->
-                    <div class="grid-item ca1" style="position: absolute; left: 0px; top: 262px;">
-                        <div class="grid-inner">
-                            <img src="images/portfolio/pt6.png" alt="El Maguey: tapas y algo más">
-                            <div class="port-hover">
-                                <h4 class="project-title">El Maguey</h4>
-                                <a href="#" class="port-popup" data-toggle="modal" data-target="#modal-5"><span class="ti-plus"></span></a>
-                            </div>
-                        </div> <!--Grid Inner End-->
-                        <div class="modal fade" id="modal-5" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
-                            <div class="modal-dialog modal-dialog-centered" role="document">
-                                <div class="modal-content">
-                                    <div class="modal-body">
-                                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                                            <span aria-hidden="true">×</span>
-                                        </button>
-                                        <div class="row">
-                                            <div class="col-lg-5 col-sm-5">
-                                                <img src="images/portfolio/pt6.png" alt="El Maguey: tapas y algo más">
-                                            </div>
-                                            <div class="col-lg-7 col-sm-7">
-                                                <div class="demo-details">
-                                                    <h3 class="project-heading">El Maguey: tapas y algo más</h3>
-                                                    <h5 class="category">Categoría: Branding</h5>
-                                                    <p>Diseño de logotipo y paleta de color para El Maguey.</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div> <!--Modal End-->
-                    </div><!--Grid Item End-->
-                    <div class="grid-item ca2 ca4" style="position: absolute; left: 276px; top: 262px;">
-                        <div class="grid-inner">
-                            <img src="images/portfolio/pt5.jpg" alt="Exhibidor Chivas Regal Extra">
-                            <div class="port-hover">
-                                <h4 class="project-title">Exhibidor Chivas Regal</h4>
-                                <a href="#" class="port-popup" data-toggle="modal" data-target="#modal-6"><span class="ti-plus"></span></a>
-                            </div>
-                        </div> <!--Grid Inner End-->
-                        <div class="modal fade" id="modal-6" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
-                            <div class="modal-dialog modal-dialog-centered" role="document">
-                                <div class="modal-content">
-                                    <div class="modal-body">
-                                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                                            <span aria-hidden="true">×</span>
-                                        </button>
-                                        <div class="row">
-                                            <div class="col-lg-5 col-sm-5">
-                                                <img src="images/portfolio/pt5.jpg" alt="Exhibidor Chivas Regal Extra">
-                                            </div>
-                                            <div class="col-lg-7 col-sm-7">
-                                                <div class="demo-details">
-                                                    <h3 class="project-heading">Exhibidor Chivas Regal Extra</h3>
-                                                    <h5 class="category">Categoría: Diseño, Merchandising</h5>
-                                                    <p>Diseño y modelado 3D de exhibidor para punto de venta.</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div> <!--Modal End-->
-                    </div><!--Grid Item End-->
-                    <div class="grid-item ca3" style="position: absolute; left: 552px; top: 262px;">
-                        <div class="grid-inner">
-                            <img src="images/portfolio/pt3.png" alt="Sitio web Quimvetsa">
-                            <div class="port-hover">
-                                <h4 class="project-title">Sitio web Quimvetsa</h4>
-                                <a href="#" class="port-popup" data-toggle="modal" data-target="#modal-7"><span class="ti-plus"></span></a>
-                            </div>
-                        </div> <!--Grid Inner End-->
-                        <div class="modal fade" id="modal-7" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
-                            <div class="modal-dialog modal-dialog-centered" role="document">
-                                <div class="modal-content">
-                                    <div class="modal-body">
-                                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                                            <span aria-hidden="true">×</span>
-                                        </button>
-                                        <div class="row">
-                                            <div class="col-lg-5 col-sm-5">
-                                                <img src="images/portfolio/pt3.png" alt="Sitio web Quimvetsa">
-                                            </div>
-                                            <div class="col-lg-7 col-sm-7">
-                                                <div class="demo-details">
-                                                    <h3 class="project-heading">Sitio web Quimvetsa</h3>
-                                                    <h5 class="category">Categoría: Web</h5>
-                                                    <p>Diseño del sitio web de Quimvetsa.</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div> <!--Modal End-->
-                    </div><!--Grid Item End-->
-                    <div class="grid-item ca3 ca4" style="position: absolute; left: 829px; top: 262px;">
-                        <div class="grid-inner">
-                            <img src="images/portfolio/pt4.jpg" alt="Sitio web: Caminata por la Seguridad Ciudadana y el Medio Ambiente">
-                            <div class="port-hover">
-                                <h4 class="project-title">Caminata por la Seguridad Ciudadana</h4>
-                                <a href="#" class="port-popup" data-toggle="modal" data-target="#modal-8"><span class="ti-plus"></span></a>
-                            </div>
-                        </div> <!--Grid Inner End-->
-                        <div class="modal fade" id="modal-8" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
-                            <div class="modal-dialog modal-dialog-centered" role="document">
-                                <div class="modal-content">
-                                    <div class="modal-body">
-                                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                                            <span aria-hidden="true">×</span>
-                                        </button>
-                                        <div class="row">
-                                            <div class="col-lg-5 col-sm-5">
-                                                <img src="images/portfolio/pt4.jpg" alt="Sitio web: Caminata por la Seguridad Ciudadana y el Medio Ambiente">
-                                            </div>
-                                            <div class="col-lg-7 col-sm-7">
-                                                <div class="demo-details">
-                                                    <h3 class="project-heading">Sitio web: Caminata por la Seguridad Ciudadana y el Medio Ambiente</h3>
-                                                    <h5 class="category">Categoría: Web, Marketing</h5>
-                                                    <p>Diseño de sitio web para una campaña de la Caminata por la Seguridad Ciudadana y el Medio Ambiente.</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div> <!--Modal End-->
-                    </div><!--Grid Item End-->
-                </div>
-            </div>
-        </div>
+<section id="trayectoria">
+  <div class="wrap cols">
+    <div>
+      <p class="eyebrow">Experiencia</p>
+      <h3 class="col-title">Trayectoria</h3>
+      <ul class="tl">
+        <li><time>1S2024 – actualidad</time><h4>Docente universitario</h4><em>UNICA-FADA</em><p>Docente de planta desde 1S2026. Talleres de Modelado Digital I a IV (Cinema 4D) y Diseño Digital (Photoshop, InDesign).</p></li>
+        <li><time>MAY 2024 – FEB 2026</time><h4>Coordinador de carreras</h4><em>UCC</em><p>Marketing y Publicidad, Diseño Gráfico y Publicitario, y Comunicación Empresarial y RR. PP.</p><span class="logro">Diseño curricular de las tres carreras y modernización de planes de estudio</span></li>
+        <li><time>2020 – 2023</time><h4>Coordinador de Diseño Gráfico</h4><em>Universidad Centroamericana (UCA)</em><p>Gestión académica y del personal docente.</p><span class="logro">Primer lugar de matrícula, 1S2023</span></li>
+        <li><time>2009 – 2020</time><h4>Docente universitario</h4><em>UCA</em><p>Docente, tutor y evaluador de formas de culminación de estudios. Revisión y actualización de 10 programas de asignaturas.</p></li>
+        <li><time>2016 – actualidad</time><h4>Creativo publicitario freelance</h4><em>Independiente</em><p>Restaurantes, hoteles y organizaciones no gubernamentales.</p></li>
+        <li><time>2014 – 2016</time><h4>Diseñador gráfico in-house</h4><em>Panzyma Laboratories</em><p>Packaging, diseño editorial y marketing digital.</p></li>
+        <li><time>2008 – 2009</time><h4>Diseñador publicitario y editorial</h4><em>DDB Nicaragua</em></li>
+        <li><time>1999 – 2007</time><h4>Creativo gráfico</h4><em>ESKIMO, S.A.</em><p>Packaging, visual merchandising, material POP y sitio web con e-commerce.</p></li>
+        <li><time>1989 – 1999</time><h4>Diseño y preprensa digital</h4><em>Lotería Nacional · EDITRONIC</em></li>
+      </ul>
     </div>
+    <div>
+      <p class="eyebrow">Formación</p>
+      <h3 class="col-title">Educación</h3>
+      <ul class="tl">
+        <li><time>2020 – 2022</time><h4>Maestría en Gerencia de Marketing y Publicidad</h4><em>Universidad Nacional Politécnica (UNP)</em><p>Finalizada, en proceso de titulación.</p></li>
+        <li><time>2006</time><h4>Diseño de Identidad Corporativa</h4><em>UCA</em></li>
+        <li><time>2003</time><h4>Gerencia de Mercadeo y Publicidad</h4><em>Universidad Americana (UAM)</em><p>Con profesores del Tecnológico de Monterrey, México.</p></li>
+        <li><time>1993 – 1998</time><h4>Licenciatura en Diseño Gráfico</h4><em>UPOLI</em><p>Primera cohorte de la carrera en Nicaragua.</p></li>
+      </ul>
+    </div>
+  </div>
 </section>
-<!--Portfolio Section End-->
 
+<section id="contacto" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>¿Trabajamos juntos?</h2>
+        <p>Cuéntame sobre tu proyecto de marca, packaging, editorial o web, o escríbeme por una oportunidad docente o académica.</p>
+        <a class="btn" href="mailto:rdelgadillog@gmail.com">Escríbeme</a>
+      </div>
+      <ul>
+        <li><a href="mailto:rdelgadillog@gmail.com">rdelgadillog@gmail.com</a></li>
+        <li><a href="tel:+50557692305">+505 5769-2305</a></li>
+        <li>Managua, Nicaragua</li>
+        <li><a href="doc/CVridel_2026.pdf" download>Descargar CV (PDF)</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
 
-<!--Hire Section Start-->
-<section class="hire-section section-padding" data-stellar-background-ratio=".5" style="background-position: 0% -2381.08px;">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12">
-                <div class="hire-wrap">
-                    <h2>¿Trabajamos juntos?</h2>
-                    <a href="mailto:rdelgadillog@gmail.com" class="custom-btn">Estoy a la orden</a>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-<!--Hire Section End-->
-<!--Footer Section Start-->
-<section class="footer-section">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12">
-                <div class="copy-right">
-                    <p>Copyright © Ridel | CV RIDEL | Todos
-                        los derechos reservados.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-<!--Footer Section End-->
-<!--Javascript
-========================================================-->
-<script src="js/jquery_005.js"></script>
-<link rel="stylesheet" type="text/css" href="css/s3downbar.css">
-<link rel="stylesheet" type="text/css" href="css/contextmenu.css">
-<link rel="stylesheet" type="text/css" href="css/tooltip.css">
-<script src="js/popper.js"></script>
-<script src="js/bootstrap.js"></script>
-<script src="js/jquery_002.js"></script>
-<script src="js/isotope.js"></script>
-<script src="js/owl.js"></script>
-<script src="js/jquery_007.js"></script>
-<script src="js/jquery_006.js"></script>
-<script src="js/jquery_003.js"></script>
-<script src="js/wow.js"></script>
-<script src="js/jquery_008.js"></script>
-<script src="js/jquery.js"></script>
-<script src="js/wow.js"></script>
-<script src="js/js.js"></script>
-<script src="js/jquery_004.js"></script>
-<script src="js/form.js"></script>
-<script src="js/custom.js"></script>
-<a id="scrollUp" href="#top" style="position: fixed; z-index: 2147483647; display: none;">
-    <span class="ti-angle-up"></span></a>
+<footer><div class="wrap">© 2026 Ricardo Delgadillo. Todos los derechos reservados.</div></footer>
+
+<dialog id="dlg" aria-label="Detalle del proyecto">
+  <button class="close" aria-label="Cerrar">×</button>
+  <div class="modal"><img id="dImg" alt=""><div><h3 id="dTitle"></h3><p class="tag" id="dTag"></p><div id="dText"></div></div></div>
+</dialog>
+
+<script>
+const works=[
+ {img:'pt9.png',t:'Informe ProNicaragua',c:['diseno','marketing'],tag:'Branding · Diseño editorial · Julio 2007',d:['Diseño editorial de una publicación corporativa: de la portada a los gráficos internos, con retoque fotográfico.']},
+ {img:'pt10.png',t:'Kola Shaler',c:['diseno','marketing'],tag:'Diseño · Marketing',d:['Gráfica publicitaria para la marca Kola Shaler.']},
+ {img:'w_eskimo_grande.jpg',t:'Eskimo Grande',c:['diseno','marketing'],tag:'Diseño publicitario · Anuncio de revista',d:['Anuncio de revista para la campaña de lanzamiento de Eskimo Grande.']},
+ {img:'pt8.png',t:'Manual de identidad Quimvetsa',c:['branding','diseno'],tag:'Branding · Diseño editorial',d:['Manual de identidad corporativa: composición, fotografía corporativa y aplicaciones de marca.']},
+ {img:'w_biomax.jpg',t:'Rediseño de empaque BioMax',c:['branding','diseno'],tag:'Packaging',d:['Rediseño de la caja plegadiza del producto BIO-MAX, con comparación entre el diseño anterior y el nuevo.']},
+ {img:'pt6.png',t:'El Maguey',c:['branding'],tag:'Branding',d:['Logotipo y paleta de color para El Maguey, tapas y algo más.']},
+ {img:'w_nutrimax.jpg',t:'Saco Nutrimax',c:['branding','diseno'],tag:'Packaging',d:['Diseño del saco para el alimento balanceado Nutrimax.']},
+ {img:'w_camion.jpg',t:'Rotulación de camión Nutrimax',c:['diseno','marketing'],tag:'Diseño · Marketing',d:['Rotulación de camión con vinil autoadhesivo.']},
+ {img:'w_panzyma_anuncio.jpg',t:'Panzyma Laboratories',c:['diseno','marketing'],tag:'Diseño publicitario · Anuncio de revista',d:['Anuncio para revista cinematográfica de Panzyma Laboratories.']},
+ {img:'w_panzyma_triptico.jpg',t:'Tríptico Neumología Pediátrica',c:['diseno'],tag:'Diseño editorial · Tríptico tamaño legal',d:['Folleto tríptico para el curso de actualización en Neumología Pediátrica.']},
+ {img:'w_doramax.jpg',t:'DoraMax',c:['diseno','marketing'],tag:'Diseño publicitario · Anuncio de revista',d:['Anuncio de página completa para DoraMax.']},
+ {img:'w_yoplait.jpg',t:'Yoplait',c:['diseno','marketing'],tag:'Material POP · Afiche 17"×22"',d:['Afiche de punto de venta para Yoplait.']},
+ {img:'w_eskimo_movil.jpg',t:'Decoración Eskimo móvil',c:['diseno','marketing'],tag:'Diseño · Merchandising',d:['Decoración de las unidades móviles de venta de Eskimo.']},
+ {img:'pt5.jpg',t:'Exhibidor Chivas Regal',c:['diseno','marketing','3d'],tag:'Diseño · Merchandising · 3D',d:['Diseño y modelado 3D de exhibidor para punto de venta.']},
+ {img:'w_stand_quimvetsa.jpg',t:'Stand para congreso veterinario',c:['diseno','marketing','3d'],tag:'Visualización 3D · Exhibición',d:['Propuestas 3D de stand para congreso veterinario, con las marcas Quimvetsa, Draminski y Pro Pac.']},
+ {img:'w_microbus_propac.jpg',t:'Forro de microbús PRO PAC',c:['diseno','marketing','3d'],tag:'Rotulación · Visualización 3D · Mayo 2013',d:['Proyecto de forro vehicular para PRO PAC, con planos de dimensiones y visualización 3D.']},
+ {img:'w_vino.jpg',t:'Render de vino',c:['3d'],tag:'Visualización 3D',d:['Render 3D de botella y copa de vino.']},
+ {img:'w_stand3d.jpg',t:'Stand de exhibición 3D',c:['3d'],tag:'Visualización 3D',d:['Modelado 3D de stand de exhibición.']},
+ {img:'pt3.png',t:'Sitio web Quimvetsa',c:['web'],tag:'Web',d:['Diseño del sitio web de Quimvetsa.']},
+ {img:'pt7.png',t:'Sitio web institucional',c:['web'],tag:'Web',d:['Diseño de sitio web institucional.']},
+ {img:'pt4.jpg',t:'Caminata por la Seguridad Ciudadana',c:['web','marketing'],tag:'Web · Marketing',d:['Sitio web para la campaña de la Caminata por la Seguridad Ciudadana y el Medio Ambiente.']}
+];
+const grid=document.getElementById('grid'),dlg=document.getElementById('dlg');
+works.forEach((w,i)=>{
+  const b=document.createElement('button');b.className='work';b.dataset.c=w.c.join(' ');
+  b.innerHTML=`<img src="images/portfolio/${w.img}" alt="${w.t}" loading="lazy"><span>${w.t}</span>`;
+  b.onclick=()=>{dImg.src='images/portfolio/'+w.img;dImg.alt=w.t;dTitle.textContent=w.t;dTag.textContent=w.tag;dText.innerHTML=w.d.map(p=>`<p>${p}</p>`).join('');dlg.showModal()};
+  grid.appendChild(b);
+});
+document.querySelectorAll('.filters button').forEach(btn=>btn.onclick=()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));btn.classList.add('on');
+  const f=btn.dataset.f;document.querySelectorAll('.work').forEach(w=>w.classList.toggle('hide',f!=='*'&&!w.dataset.c.split(' ').includes(f)));
+});
+dlg.querySelector('.close').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+const mb=document.querySelector('.menu-btn'),menu=document.getElementById('menu');
+mb.onclick=()=>{const o=menu.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>{menu.classList.remove('open');mb.setAttribute('aria-expanded',false)});
+</script>
 </body>
 </html>
