@@ -52,16 +52,23 @@ nav a:hover{color:var(--accent)}
 /* Hero */
 .hero{padding:72px 0 88px;background:radial-gradient(900px 500px at 78% 40%,rgba(255,77,28,.14),transparent 70%)}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
-.hello{color:var(--muted);font-size:1.05rem;margin-bottom:6px}
-.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);letter-spacing:-.03em;margin-bottom:10px}
+.hero .eyebrow{margin-bottom:18px}
+.hello{color:var(--muted);font-size:1.05rem;margin-bottom:10px}
+.hello strong{color:var(--text);font-weight:600}
+.hero h1{font-size:clamp(2rem,4.6vw,3.5rem);letter-spacing:-.03em;margin-bottom:18px}
 .role{font:700 clamp(1.3rem,2.6vw,1.9rem) "Space Grotesk",sans-serif;color:var(--accent);margin-bottom:20px}
 .lead{max-width:520px;color:var(--muted);margin-bottom:30px}
 .cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);background:var(--panel);border:1px solid var(--line);border-radius:12px;max-width:620px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);background:var(--panel);border:1px solid var(--line);border-radius:12px;max-width:560px}
 .stats div{padding:18px 16px;border-right:1px solid var(--line)}
 .stats div:last-child{border:0}
 .stats b{display:block;font:700 1.6rem "Space Grotesk",sans-serif;color:var(--accent)}
 .stats small{color:var(--muted);font-size:.78rem;line-height:1.3;display:block}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:560px;margin-top:14px}
+.path{display:flex;flex-direction:column;gap:4px;align-items:flex-start;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--accent);transition:.2s}
+.path:hover{border-color:var(--accent);transform:translateY(-2px)}
+.path b{font:700 1rem "Space Grotesk",sans-serif;color:var(--text);margin-top:6px}
+.path small{color:var(--muted);font-size:.8rem;line-height:1.3}
 .portrait{justify-self:center;position:relative;width:min(380px,100%)}
 .portrait::before{content:"";position:absolute;inset:8% -6% -6% 10%;border-radius:50%;background:#1b1b1f;z-index:0}
 .portrait img{position:relative;z-index:1;border-radius:20px;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;filter:grayscale(.15) contrast(1.03);border:1px solid var(--line)}
@@ -143,9 +150,8 @@ footer{padding:36px 0;color:var(--muted);font-size:.85rem;border-top:1px solid v
 @media (max-width:560px){
   .services{grid-template-columns:1fr}
   .grid{columns:1}
-  .stats{grid-template-columns:1fr 1fr}
-  .stats div:nth-child(2){border-right:0}
-  .stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .stats div{padding:14px 10px}
+  .stats b{font-size:1.35rem}
   section{padding:68px 0}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
@@ -173,19 +179,28 @@ footer{padding:36px 0;color:var(--muted);font-size:.85rem;border-top:1px solid v
 <section class="hero">
   <div class="wrap">
     <div>
-      <p class="hello">Hola, soy</p>
-      <h1>Ricardo Delgadillo</h1>
-      <p class="role">Diseñador gráfico y docente universitario</p>
-      <p class="lead">Ayudo a pymes y emprendedores a construir marcas que se recuerden. Branding, packaging, modelado 3D y marketing, con más de 30 años de experiencia. También formo a nuevos diseñadores como docente universitario.</p>
+      <p class="eyebrow">Diseño · Estrategia · Formación</p>
+      <p class="hello">Hola, soy <strong>Ricardo Delgadillo</strong></p>
+      <h1>Transformo ideas en marcas y conocimiento en oportunidades.</h1>
+      <p class="lead">Ayudo a pymes y emprendedores a construir marcas que se recuerden, con branding, packaging, modelado 3D y marketing. También formo a nuevos diseñadores como docente universitario, con más de 30 años de experiencia.</p>
       <div class="cta">
         <a class="btn primary" href="#contacto">Trabajemos juntos</a>
         <a class="btn ghost" href="doc/CVridel_2026.pdf" download>Descargar CV</a>
       </div>
       <div class="stats" role="list">
-        <div role="listitem"><b>30+</b><small>años en diseño gráfico</small></div>
-        <div role="listitem"><b>15+</b><small>años en docencia universitaria</small></div>
-        <div role="listitem"><b>6</b><small>empresas y agencias donde he trabajado</small></div>
+        <div role="listitem"><b>30+</b><small>años de experiencia</small></div>
+        <div role="listitem"><b>15+</b><small>años de docencia</small></div>
         <div role="listitem"><b>21</b><small>proyectos en el portafolio</small></div>
+      </div>
+      <div class="paths">
+        <a class="path" href="#servicios">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg>
+          <b>Studio</b><small>Branding, packaging, 3D y web</small>
+        </a>
+        <a class="path" href="#trayectoria">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2.5 9 2.5 12 0v-5"/><path d="M22 10v6"/></svg>
+          <b>Academia</b><small>Docencia y coordinación académica</small>
+        </a>
       </div>
     </div>
     <div class="portrait"><img src="images/avatar.jpg" alt="Retrato de Ricardo Delgadillo" width="800" height="1000"></div>
